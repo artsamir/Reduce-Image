@@ -1,0 +1,36 @@
+# Node modules
+node_modules/
+
+# Build output
+client/build/
+server/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+*.zip
+*.tar.gz
+
+# AWS Elastic Beanstalk
+.elasticbeanstalk/
+
+# Coverage
+coverage/
+
+# S3 upload artifacts
+*.s3-upload
