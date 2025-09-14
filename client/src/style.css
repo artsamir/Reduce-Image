@@ -1,3 +1,312 @@
+/* --- Blog Article Section Styles --- */
+.blog {
+  max-width: 900px;
+  margin: 48px auto 0 auto;
+  padding: 0 16px 48px 16px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(60,60,120,0.10);
+}
+.blog h2 {
+  font-size: 2.2rem;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  color: #357ae8;
+  text-align: center;
+  margin-bottom: 28px;
+  letter-spacing: 0.5px;
+}
+.blog p, .blog ul, .blog ol {
+  font-size: 1.13rem;
+  color: #2d3a4b;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  line-height: 1.7;
+}
+.blog-page {
+  margin-bottom: 36px;
+  padding: 24px 0 0 0;
+  border-top: 1px solid #e3eeff;
+}
+.blog-page:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+.blog-page h3 {
+  font-size: 1.35rem;
+  color: #4f8cff;
+  margin-bottom: 12px;
+  font-family: 'Segoe UI Semibold', 'Roboto', Arial, sans-serif;
+}
+.blog ul, .blog ol {
+  margin: 12px 0 12px 24px;
+}
+.blog ul li, .blog ol li {
+  margin-bottom: 7px;
+  font-size: 1.08rem;
+}
+.blog-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 18px 0;
+  background: #f7fafd;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(60,60,120,0.07);
+}
+.blog-table th, .blog-table td {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 1.05rem;
+}
+.blog-table th {
+  background: #e3eeff;
+  color: #357ae8;
+  font-weight: 600;
+}
+.blog-table tr:nth-child(even) td {
+  background: #f0f6ff;
+}
+.blog-table tr:nth-child(odd) td {
+  background: #fff;
+}
+.blog-tip {
+  background: linear-gradient(90deg, #e3eeff 0%, #f0f6ff 100%);
+  color: #357ae8;
+  border-left: 5px solid #4f8cff;
+  padding: 16px 22px;
+  margin: 22px 0 0 0;
+  font-size: 1.13rem;
+  border-radius: 8px;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  box-shadow: 0 2px 8px rgba(60,60,120,0.07);
+}
+
+@media (max-width: 900px) {
+  .blog {
+    padding: 0 2vw 32px 2vw;
+  }
+  .blog-table th, .blog-table td {
+    padding: 10px 6px;
+    font-size: 0.98rem;
+  }
+  .blog h2 {
+    font-size: 1.3rem;
+  }
+  .blog-page h3 {
+    font-size: 1.08rem;
+  }
+}
+/* --- Blog Section Styles --- */
+.blog-section {
+  max-width: 900px;
+  margin: 48px auto 0 auto;
+  padding: 0 16px 48px 16px;
+}
+.blog-title {
+  font-size: 2.1rem;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  color: #357ae8;
+  text-align: center;
+  margin-bottom: 32px;
+  letter-spacing: 0.5px;
+}
+.blog-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  justify-content: center;
+}
+.blog-card {
+  background: linear-gradient(120deg, #f0f6ff 0%, #e3eeff 100%);
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(60,60,120,0.10);
+  padding: 28px 22px 22px 22px;
+  width: 320px;
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-decoration: none;
+  color: #2d3a4b;
+  transition: box-shadow 0.2s, transform 0.2s, background 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+.blog-card:hover {
+  box-shadow: 0 8px 32px rgba(60,60,120,0.18);
+  background: linear-gradient(120deg, #e3eeff 0%, #f0f6ff 100%);
+  transform: translateY(-4px) scale(1.03);
+}
+.blog-icon {
+  font-size: 2.3rem;
+  margin-bottom: 18px;
+  color: #4f8cff;
+  filter: drop-shadow(0 2px 8px rgba(60,60,120,0.10));
+}
+.blog-content h3 {
+  font-size: 1.25rem;
+  font-family: 'Segoe UI Semibold', 'Roboto', Arial, sans-serif;
+  color: #357ae8;
+  margin: 0 0 8px 0;
+  letter-spacing: 0.2px;
+}
+.blog-content p {
+  font-size: 1.05rem;
+  color: #2d3a4b;
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+@media (max-width: 900px) {
+  .blog-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+  .blog-card {
+    width: 98%;
+    min-width: 0;
+  }
+}
+/* --- Navbar Styles --- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #4f8cff 0%, #357ae8 100%);
+  box-shadow: 0 2px 12px rgba(60,60,120,0.08);
+  padding: 0 32px;
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logo img {
+  height: 40px;
+  width: auto;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1 1 auto;
+  justify-content: center;
+}
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.05rem;
+  transition: color 0.2s;
+}
+.nav-links li a:hover {
+  color: #e3eeff;
+}
+.auth-button {
+  margin-left: 24px;
+}
+.auth-button a {
+  background: #fff;
+  color: #357ae8;
+  padding: 8px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+.auth-button a:hover {
+  background: #e3eeff;
+  color: #4f8cff;
+}
+.logo img {
+  filter: drop-shadow(0 2px 8px rgba(60,60,120,0.10));
+}
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 18px;
+}
+.hamburger {
+  width: 28px;
+  height: 3px;
+  background: #4f8cff;
+  display: block;
+  position: relative;
+}
+.hamburger::before, .hamburger::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 28px;
+  height: 3px;
+  background: #4f8cff;
+  transition: 0.2s;
+}
+.hamburger::before {
+  top: -9px;
+}
+.hamburger::after {
+  top: 9px;
+}
+.mobile-only {
+  display: none !important;
+}
+.desktop-only {
+  display: block !important;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 12px;
+    height: 56px;
+  }
+  .nav-links {
+    position: absolute;
+    top: 56px;
+    left: 0;
+    width: 100vw;
+    background: #fff;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    box-shadow: 0 2px 12px rgba(60,60,120,0.08);
+    display: none;
+    padding: 12px 0;
+    z-index: 99;
+  }
+  .nav-links.open {
+    display: flex !important;
+  }
+  .nav-links li {
+    width: 100%;
+    padding: 12px 24px;
+  }
+  .nav-links li a {
+    width: 100%;
+    display: block;
+    font-size: 1.1rem;
+  }
+  .auth-button.desktop-only {
+    display: none !important;
+  }
+  .auth-button.mobile-only {
+    display: block !important;
+    width: 100%;
+    margin: 12px 0 0 0;
+    text-align: left;
+  }
+  .nav-toggle {
+    display: block;
+  }
+}
 body {
   font-family: 'Roboto', sans-serif;
   background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
@@ -6,7 +315,7 @@ body {
 }
 
 .app-container {
-  max-width: 700px;
+  max-width: 885px;
   margin: 40px auto;
   background: #fff;
   border-radius: 16px;
